@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your cart | Rayal Walking Woods</title><meta name="description" content="Review your cart and place your order.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Figtree:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="cart"><div id="hdr"></div>
+<main><section><div class="wrap"><h2>Your cart</h2>
+<div id="checkout" class="co"><div class="box"><div id="lines"></div><p style="text-align:right;margin-top:10px"><button type="button" class="rm" id="clearBtn">Clear cart</button></p></div>
+<form class="box" id="orderForm"><h3>Delivery details</h3>
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Mobile number<input name="phone" type="tel" required pattern="[0-9+ ]{9,15}" title="Enter a phone number, e.g. 077 123 4567" autocomplete="tel"></label>
+<label>Delivery address<textarea name="addr" rows="2" required autocomplete="street-address"></textarea></label>
+<label>Town / city<input name="city" required></label>
+<label>Notes (optional)<input name="notes"></label>
+<h3 style="margin-top:22px">Payment method</h3><div class="pay" style="display:grid;gap:8px;margin-top:8px">
+<label><input type="radio" name="pay" value="cod" checked><span>Cash on delivery</span></label><div class="info show" data-for="cod">Pay the rider in cash when your order arrives.</div>
+<label><input type="radio" name="pay" value="card"><span>Card payment</span></label><div class="info" data-for="card">We will send you a secure payment link after you place the order.</div>
+<label><input type="radio" name="pay" value="bank"><span>Bank deposit</span></label><div class="info" data-for="bank" id="bankInfo"></div></div>
+<div class="sum" id="sum" style="margin-top:20px"></div>
+<p style="font-size:.9rem;color:var(--mute);margin-top:8px">Delivery within 7 days of your order.</p>
+<button class="btn" id="placeBtn" style="width:100%;margin-top:14px">Place order</button></form></div>
+<div id="done" hidden class="box"><h2>Order received</h2><p>Your order number is <b id="doneNo"></b>.</p><div class="note" id="doneNext"></div><p>Tap below to send your order to us on WhatsApp so we can confirm it quickly.</p><p style="margin:14px 0"><a class="btn" id="waBtn" target="_blank" rel="noopener">Send order on WhatsApp</a> <a class="btn alt" href="shop.html">Keep shopping</a></p><pre id="doneMsg" style="white-space:pre-wrap;font:inherit;color:var(--mute)"></pre></div>
+</div></section></main>
+<div id="ftr"></div><script src="app.js"></script></body></html>
